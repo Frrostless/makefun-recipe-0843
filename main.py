@@ -8,8 +8,8 @@ the dish taste expensive.
 import os
 
 ENTRY = (
-    "Strawberries, mascarpone, basil: rest sliced berries 10 minutes until juicy, "
-    "spoon over whipped mascarpone with torn basil — $5 berries, $16 patisserie cup."
+    "Eggs, potatoes, smoked paprika: press shredded potato in one thin cake "
+    "until crisp, slide eggs on top, dust paprika — $3 tortilla, $21 tapas-bar slice."
 )
 
 
