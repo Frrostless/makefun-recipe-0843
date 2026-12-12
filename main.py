@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "Mushrooms, butter, thyme: sear mushrooms dry 3 minutes before butter, "
-    "add thyme last — deep brown and meaty, a $22 steakhouse side for $4."
+    "add thyme last — deep brown, meaty edges, a $22 steakhouse side for $4."
 )
 
 
@@ -18,6 +18,8 @@ def main() -> None:
     assert "\n" not in line, "entry must be one line"
     assert len(line) <= 160, f"entry is {len(line)} characters, over the 160 limit"
     assert line.count(",") >= 2, "entry must name its ingredients"
+    assert ":" in line, "entry must separate ingredients from the trick"
+    assert line.count("$") == 2, "entry must carry a computable price pair"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(line + "\n")
