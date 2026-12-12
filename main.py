@@ -8,8 +8,8 @@ the dish taste expensive.
 import os
 
 ENTRY = (
-    "Mushrooms, butter, thyme: sear mushrooms dry 3 minutes before butter, "
-    "add thyme last — deep brown, meaty edges, a $22 steakhouse side for $4."
+    "Strawberries, mascarpone, basil: rest sliced berries 10 minutes until juicy, "
+    "spoon over whipped mascarpone with torn basil — $5 berries, $16 patisserie cup."
 )
 
 
